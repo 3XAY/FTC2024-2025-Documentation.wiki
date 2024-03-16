@@ -1,0 +1,1 @@
+This is the Wiki Homepage. Use this as a guide on how to use this wiki along with any extra information you may deem important.
