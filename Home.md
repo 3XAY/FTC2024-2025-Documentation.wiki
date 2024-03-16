@@ -1,1 +1,1 @@
-This is the Wiki Homepage. Use this as a guide on how to use this wiki along with any extra information you may deem important.
+This is the Wiki Homepage. Use this as a guide on how to use this wiki along with any extra information you may deem important. Create new pages for each thing you want to explain and use the sidebar as an easy way to access those pages.
